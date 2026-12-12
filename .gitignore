@@ -1,0 +1,30 @@
+## .NET / Visual Studio / Rider
+bin/
+obj/
+out/
+.vs/
+.idea/
+*.user
+*.suo
+*.userprefs
+*.swp
+*.swo
+*~
+TestResults/
+coverage/
+publish/
+
+## Environment & Secrets
+.env
+.env.*
+!.env.example
+appsettings.Production.json
+appsettings.*.local.json
+
+## Logs
+logs/
+*.log
+
+## OS
+.DS_Store
+Thumbs.db
