@@ -96,7 +96,7 @@ public sealed class ArtistProfileController(IArtistManagementService artistServi
     /// <response code="404">Service not found.</response>
     [HttpDelete("services/{serviceId:guid}")]
     [ProducesResponseType(StatusCodes.Status204NoContent)]
-    [ProducesResponseType(typeof(ProblemDetails), StatsCodes.Status404NotFound)]
+    [ProducesResponseType(typeof(ProblemDetails), StatusCodes.Status404NotFound)]
     public async Task<IActionResult> DeleteService(Guid serviceId, CancellationToken ct)
     {
         await artistService.DeleteServiceAsync(GetUserId(), serviceId, ct);
